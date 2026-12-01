@@ -190,7 +190,7 @@ Or save `[AGENTS.md](https://programasweights.com/agents)` to your project root 
 - **Extraction** — emails, names, dates from messy unstructured text
 - **Log triage** — extract errors from verbose output, filter noise
 - **Intent routing** — map user descriptions to the closest URL, menu item, or setting
-- **Agent preprocessing** — parse tool calls, validate outputs, route tasks
+- **Agent preprocessing** — parse tool calls, validate outputs, route tasks. [Build a small model that turns English requests into tool calls.](https://programasweights.com/small-language-models-for-agents#runnable-example)
 
 ## Authentication
 

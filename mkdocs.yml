@@ -1,5 +1,5 @@
 site_name: ProgramAsWeights Documentation
-site_url: https://programasweights.readthedocs.io
+site_url: !ENV [READTHEDOCS_CANONICAL_URL, 'https://programasweights.readthedocs.io/en/latest/']
 site_description: Compile natural language specifications into neural programs that run locally.
 repo_url: https://github.com/programasweights/programasweights-python
 repo_name: programasweights/programasweights-python
